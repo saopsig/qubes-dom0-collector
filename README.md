@@ -1,3 +1,6 @@
-# Qubes dom0 policy/config collector
+# some scripts
+A few scripts I wrote for myself
 
-Creates tarballs of /etc/qubes and /etc/qubes-rpc and stores them in a folder in /home/ for Qubes backups
+Scripts currently in repository:
+ - Qubes Dom0 backup information collector
+ - Generator for random phrases
